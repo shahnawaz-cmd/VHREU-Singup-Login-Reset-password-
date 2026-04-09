@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Authentication Test Report - 20260409_223559</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; 
+               background: #f8fafc; color: #1f2937; line-height: 1.6; }
+        .header { background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%); 
+                  color: white; padding: 2rem; text-align: center; }
+        .container { max-width: 1400px; margin: 0 auto; padding: 2rem; }
+        .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-bottom: 2rem; }
+        .stat-card { background: white; padding: 1.5rem; border-radius: 12px; 
+                     text-align: center; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+        .stat-value { font-size: 2.5rem; font-weight: 700; }
+        .flow-info { background: #e0e7ff; padding: 1rem; border-radius: 8px; margin-bottom: 2rem; }
+        table { width: 100%; background: white; border-radius: 12px; overflow: hidden; 
+                box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+        th { background: #f1f5f9; padding: 1rem; text-align: left; font-weight: 600; }
+        td { padding: 0.75rem 1rem; border-bottom: 1px solid #e2e8f0; }
+        .badge { padding: 0.25rem 0.75rem; border-radius: 9999px; font-size: 0.75rem; font-weight: 600; }
+        .badge-valid { background: #d1fae5; color: #065f46; }
+        .badge-invalid { background: #fee2e2; color: #991b1b; }
+        .badge-edge_case { background: #fef3c7; color: #92400e; }
+        code { background: #f1f5f9; padding: 0.2rem 0.4rem; border-radius: 4px; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>🔐 Sequential Authentication Testing Report</h1>
+        <div>Generated: 2026-04-09 22:35:59</div>
+        <div>Test Flow: Signup → Login → Reset Password</div>
+    </div>
+    
+    <div class="container">
+        <div class="stats">
+            <div class="stat-card">
+                <div class="stat-value" style="color: #3b82f6;">31</div>
+                <div class="stat-label">Total Tests</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value" style="color: #10b981;">9</div>
+                <div class="stat-label">Passed</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value" style="color: #ef4444;">22</div>
+                <div class="stat-label">Failed</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value" style="color: #f59e0b;">0</div>
+                <div class="stat-label">Errors</div>
+            </div>
+        </div>
+        
+        <div class="flow-info">
+            <strong>🔄 Test Execution Flow:</strong> 
+            Phase 1: Signup (Browser opened) → Browser closed → 
+            Phase 2: Login (New browser opened) → Browser closed → 
+            Phase 3: Reset Password (New browser opened)
+            <br>
+            <strong>📧 Test Email:</strong> quliayasmm@gmail.com | 
+            <strong>📱 Test Phone:</strong> 1234567890
+            <br>
+            <strong>📊 Pass Rate:</strong> 29.0% (9/31 tests passed)
+        </div>
+        
+        <h2>📋 Test Results (Grouped by Phase)</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Test Name</th>
+                    <th>Type</th>
+                    <th>Status</th>
+                    <th>Result</th>
+                    <th>Time</th>
+                    <th>SS</th>
+                </tr>
+            </thead>
+            <tbody>
+                
+                <tr style="background: #e0e7ff;">
+                    <td colspan="8"><strong>📌 SIGNUP PHASE</strong></td>
+                </tr>
+                
+            <tr>
+                <td><code>SIGNUP-001</code></td>
+                <td>Valid Signup - All Fields (Mandatory + Optional)</td>
+                <td><span class="badge badge-valid">valid</span></td>
+                <td style="color: #ef4444;">❌ Failed</td>
+                <td>Signup failed - check page for errors...</td>
+                <td>15.67s</td>
+                <td>3 📸</td>
+            </tr>
+            
+            <tr>
+                <td><code>SIGNUP-002</code></td>
+                <td>Valid Signup - Only Mandatory Fields (No Phone)</td>
+                <td><span class="badge badge-valid">valid</span></td>
+                <td style="color: #ef4444;">❌ Failed</td>
+                <td>Signup failed - check page for errors...</td>
+                <td>10.32s</td>
+                <td>3 📸</td>
+            </tr>
+            
+            <tr>
+                <td><code>SIGNUP-003</code></td>
+                <td>Invalid Signup - Password Mismatch</td>
+                <td><span class="badge badge-invalid">invalid</span></td>
+                <td style="color: #10b981;">✅ Passed</td>
+                <td>Signup failed - check page for errors...</td>
+                <td>9.73s</td>
+                <td>3 📸</td>
+            </tr>
+            
+            <tr>
+                <td><code>SIGNUP-004</code></td>
+                <td>Invalid Signup - Invalid Email Format</td>
+                <td><span class="badge badge-invalid">invalid</span></td>
+                <td style="color: #10b981;">✅ Passed</td>
+                <td>Signup failed - check page for errors...</td>
+                <td>9.89s</td>
+                <td>3 📸</td>
+            </tr>
+            
+            <tr>
+                <td><code>SIGNUP-005</code></td>
+                <td>Invalid Signup - Weak Password</td>
+                <td><span class="badge badge-invalid">invalid</span></td>
+                <td style="color: #10b981;">✅ Passed</td>
+                <td>Signup failed - check page for errors...</td>
+                <td>9.66s</td>
+                <td>3 📸</td>
+            </tr>
+            
+            <tr>
+                <td><code>SIGNUP-006</code></td>
+                <td>Invalid Signup - Empty Email</td>
+                <td><span class="badge badge-invalid">invalid</span></td>
+                <td style="color: #10b981;">✅ Passed</td>
+                <td>Signup failed - check page for errors...</td>
+                <td>9.83s</td>
+                <td>3 📸</td>
+            </tr>
+            
+            <tr>
+                <td><code>SIGNUP-007</code></td>
+                <td>Invalid Signup - Empty Password</td>
+                <td><span class="badge badge-invalid">invalid</span></td>
+                <td style="color: #10b981;">✅ Passed</td>
+                <td>Signup failed - check page for errors...</td>
+                <td>9.76s</td>
+                <td>3 📸</td>
+            </tr>
+            
+            <tr>
+                <td><code>SIGNUP-008</code></td>
+                <td>Invalid Signup - Invalid Phone Format</td>
+                <td><span class="badge badge-invalid">invalid</span></td>
+                <td style="color: #10b981;">✅ Passed</td>
+                <td>Signup failed - check page for errors...</td>
+                <td>9.77s</td>
+                <td>3 📸</td>
+            </tr>
+            
+            <tr>
+                <td><code>SIGNUP-009</code></td>
+                <td>Edge Case - Email with Spaces</td>
+                <td><span class="badge badge-edge_case">edge_case</span></td>
+                <td style="color: #ef4444;">❌ Failed</td>
+                <td>Signup failed - check page for errors...</td>
+                <td>9.79s</td>
+                <td>3 📸</td>
+            </tr>
+            
+                <tr style="background: #e0e7ff;">
+                    <td colspan="8"><strong>📌 LOGIN PHASE</strong></td>
+                </tr>
+                
+            <tr>
+                <td><code>LOGIN-001</code></td>
+                <td>Valid Login - Newly Created Account</td>
+                <td><span class="badge badge-valid">valid</span></td>
+                <td style="color: #ef4444;">❌ Failed</td>
+                <td>Login failed - invalid credentials...</td>
+                <td>11.27s</td>
+                <td>3 📸</td>
+            </tr>
+            
+            <tr>
+                <td><code>LOGIN-002</code></td>
+                <td>Valid Login - Existing Account</td>
+                <td><span class="badge badge-valid">valid</span></td>
+                <td style="color: #ef4444;">❌ Failed</td>
+                <td>Login failed - invalid credentials...</td>
+                <td>11.03s</td>
+                <td>3 📸</td>
+            </tr>
+            
+            <tr>
+                <td><code>LOGIN-003</code></td>
+                <td>Invalid Login - Wrong Password</td>
+                <td><span class="badge badge-invalid">invalid</span></td>
+                <td style="color: #10b981;">✅ Passed</td>
+                <td>Login failed - invalid credentials...</td>
+                <td>9.73s</td>
+                <td>3 📸</td>
+            </tr>
+            
+            <tr>
+                <td><code>LOGIN-004</code></td>
+                <td>Invalid Login - Non-existent Email</td>
+                <td><span class="badge badge-invalid">invalid</span></td>
+                <td style="color: #10b981;">✅ Passed</td>
+                <td>Login failed - invalid credentials...</td>
+                <td>9.49s</td>
+                <td>3 📸</td>
+            </tr>
+            
+            <tr>
+                <td><code>LOGIN-005</code></td>
+                <td>Invalid Login - Empty Fields</td>
+                <td><span class="badge badge-invalid">invalid</span></td>
+                <td style="color: #ef4444;">❌ Failed</td>
+                <td>Login failed - invalid credentials...</td>
+                <td>9.54s</td>
+                <td>3 📸</td>
+            </tr>
+            
+            <tr>
+                <td><code>LOGIN-006</code></td>
+                <td>Invalid Login - Empty Password</td>
+                <td><span class="badge badge-invalid">invalid</span></td>
+                <td style="color: #ef4444;">❌ Failed</td>
+                <td>Login failed - invalid credentials...</td>
+                <td>9.65s</td>
+                <td>3 📸</td>
+            </tr>
+            
+            <tr>
+                <td><code>SEC-001</code></td>
+                <td>SQL Injection Test 1</td>
+                <td><span class="badge badge-invalid">invalid</span></td>
+                <td style="color: #ef4444;">❌ Failed</td>
+                <td>Login failed - invalid credentials...</td>
+                <td>9.58s</td>
+                <td>3 📸</td>
+            </tr>
+            
+            <tr>
+                <td><code>SEC-002</code></td>
+                <td>SQL Injection Test 2</td>
+                <td><span class="badge badge-invalid">invalid</span></td>
+                <td style="color: #ef4444;">❌ Failed</td>
+                <td>Login failed - invalid credentials...</td>
+                <td>9.68s</td>
+                <td>3 📸</td>
+            </tr>
+            
+            <tr>
+                <td><code>SEC-003</code></td>
+                <td>SQL Injection Test 3</td>
+                <td><span class="badge badge-invalid">invalid</span></td>
+                <td style="color: #ef4444;">❌ Failed</td>
+                <td>Login failed - invalid credentials...</td>
+                <td>9.65s</td>
+                <td>3 📸</td>
+            </tr>
+            
+            <tr>
+                <td><code>SEC-101</code></td>
+                <td>XSS Test 1</td>
+                <td><span class="badge badge-invalid">invalid</span></td>
+                <td style="color: #ef4444;">❌ Failed</td>
+                <td>Login failed - invalid credentials...</td>
+                <td>9.57s</td>
+                <td>3 📸</td>
+            </tr>
+            
+            <tr>
+                <td><code>SEC-102</code></td>
+                <td>XSS Test 2</td>
+                <td><span class="badge badge-invalid">invalid</span></td>
+                <td style="color: #ef4444;">❌ Failed</td>
+                <td>Login failed - invalid credentials...</td>
+                <td>9.58s</td>
+                <td>3 📸</td>
+            </tr>
+            
+            <tr>
+                <td><code>SEC-103</code></td>
+                <td>XSS Test 3</td>
+                <td><span class="badge badge-invalid">invalid</span></td>
+                <td style="color: #ef4444;">❌ Failed</td>
+                <td>Login failed - invalid credentials...</td>
+                <td>9.58s</td>
+                <td>3 📸</td>
+            </tr>
+            
+                <tr style="background: #e0e7ff;">
+                    <td colspan="8"><strong>📌 RESET_PASSWORD PHASE</strong></td>
+                </tr>
+                
+            <tr>
+                <td><code>RESET-001</code></td>
+                <td>Valid Reset Password - Existing Email</td>
+                <td><span class="badge badge-valid">valid</span></td>
+                <td style="color: #10b981;">✅ Passed</td>
+                <td>Reset password email sent...</td>
+                <td>11.39s</td>
+                <td>3 📸</td>
+            </tr>
+            
+            <tr>
+                <td><code>RESET-002</code></td>
+                <td>Invalid Reset Password - Non-existent Email</td>
+                <td><span class="badge badge-invalid">invalid</span></td>
+                <td style="color: #ef4444;">❌ Failed</td>
+                <td>Reset password email sent...</td>
+                <td>9.35s</td>
+                <td>3 📸</td>
+            </tr>
+            
+            <tr>
+                <td><code>RESET-003</code></td>
+                <td>Invalid Reset Password - Invalid Email</td>
+                <td><span class="badge badge-invalid">invalid</span></td>
+                <td style="color: #ef4444;">❌ Failed</td>
+                <td>Reset password email sent...</td>
+                <td>9.38s</td>
+                <td>3 📸</td>
+            </tr>
+            
+            <tr>
+                <td><code>RESET-004</code></td>
+                <td>Invalid Reset Password - Empty Email</td>
+                <td><span class="badge badge-invalid">invalid</span></td>
+                <td style="color: #ef4444;">❌ Failed</td>
+                <td>Reset password email sent...</td>
+                <td>9.28s</td>
+                <td>3 📸</td>
+            </tr>
+            
+                <tr style="background: #e0e7ff;">
+                    <td colspan="8"><strong>📌 LOGIN PHASE</strong></td>
+                </tr>
+                
+            <tr>
+                <td><code>SEC-001</code></td>
+                <td>SQL Injection Test 1</td>
+                <td><span class="badge badge-invalid">invalid</span></td>
+                <td style="color: #ef4444;">❌ Failed</td>
+                <td>Login failed - invalid credentials...</td>
+                <td>11.37s</td>
+                <td>3 📸</td>
+            </tr>
+            
+            <tr>
+                <td><code>SEC-002</code></td>
+                <td>SQL Injection Test 2</td>
+                <td><span class="badge badge-invalid">invalid</span></td>
+                <td style="color: #ef4444;">❌ Failed</td>
+                <td>Login failed - invalid credentials...</td>
+                <td>9.92s</td>
+                <td>3 📸</td>
+            </tr>
+            
+            <tr>
+                <td><code>SEC-003</code></td>
+                <td>SQL Injection Test 3</td>
+                <td><span class="badge badge-invalid">invalid</span></td>
+                <td style="color: #ef4444;">❌ Failed</td>
+                <td>Login failed - invalid credentials...</td>
+                <td>9.69s</td>
+                <td>3 📸</td>
+            </tr>
+            
+            <tr>
+                <td><code>SEC-101</code></td>
+                <td>XSS Test 1</td>
+                <td><span class="badge badge-invalid">invalid</span></td>
+                <td style="color: #ef4444;">❌ Failed</td>
+                <td>Login failed - invalid credentials...</td>
+                <td>9.62s</td>
+                <td>3 📸</td>
+            </tr>
+            
+            <tr>
+                <td><code>SEC-102</code></td>
+                <td>XSS Test 2</td>
+                <td><span class="badge badge-invalid">invalid</span></td>
+                <td style="color: #ef4444;">❌ Failed</td>
+                <td>Login failed - invalid credentials...</td>
+                <td>9.63s</td>
+                <td>3 📸</td>
+            </tr>
+            
+            <tr>
+                <td><code>SEC-103</code></td>
+                <td>XSS Test 3</td>
+                <td><span class="badge badge-invalid">invalid</span></td>
+                <td style="color: #ef4444;">❌ Failed</td>
+                <td>Login failed - invalid credentials...</td>
+                <td>9.57s</td>
+                <td>3 📸</td>
+            </tr>
+            
+            </tbody>
+        </table>
+        
+        <div style="margin-top: 2rem; padding: 1rem; background: #f1f5f9; border-radius: 8px; text-align: center;">
+            <p>📁 Screenshots: auth_test_results/screenshots</p>
+            <p>📝 Logs: auth_test_results/logs</p>
+            <p>🔄 Browser sessions: 3 (Signup → Login → Reset)</p>
+        </div>
+    </div>
+</body>
+</html>

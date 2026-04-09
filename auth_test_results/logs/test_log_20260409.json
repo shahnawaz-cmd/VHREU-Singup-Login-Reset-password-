@@ -1,0 +1,281 @@
+[
+  {
+    "test_id": "SIGNUP-001",
+    "test_name": "Valid Signup - All Fields (Mandatory + Optional)",
+    "status": "Failed",
+    "actual_result": "Signup failed - check page for errors",
+    "response_time": 15.667964935302734,
+    "timestamp": "2026-04-09T22:29:19.486156",
+    "error_message": ""
+  },
+  {
+    "test_id": "SIGNUP-002",
+    "test_name": "Valid Signup - Only Mandatory Fields (No Phone)",
+    "status": "Failed",
+    "actual_result": "Signup failed - check page for errors",
+    "response_time": 10.32338833808899,
+    "timestamp": "2026-04-09T22:29:37.156693",
+    "error_message": ""
+  },
+  {
+    "test_id": "SIGNUP-003",
+    "test_name": "Invalid Signup - Password Mismatch",
+    "status": "Passed",
+    "actual_result": "Signup failed - check page for errors",
+    "response_time": 9.726043701171875,
+    "timestamp": "2026-04-09T22:29:49.492743",
+    "error_message": ""
+  },
+  {
+    "test_id": "SIGNUP-004",
+    "test_name": "Invalid Signup - Invalid Email Format",
+    "status": "Passed",
+    "actual_result": "Signup failed - check page for errors",
+    "response_time": 9.893933296203613,
+    "timestamp": "2026-04-09T22:30:01.232965",
+    "error_message": ""
+  },
+  {
+    "test_id": "SIGNUP-005",
+    "test_name": "Invalid Signup - Weak Password",
+    "status": "Passed",
+    "actual_result": "Signup failed - check page for errors",
+    "response_time": 9.655203104019165,
+    "timestamp": "2026-04-09T22:30:13.141259",
+    "error_message": ""
+  },
+  {
+    "test_id": "SIGNUP-006",
+    "test_name": "Invalid Signup - Empty Email",
+    "status": "Passed",
+    "actual_result": "Signup failed - check page for errors",
+    "response_time": 9.826727151870728,
+    "timestamp": "2026-04-09T22:30:24.811495",
+    "error_message": ""
+  },
+  {
+    "test_id": "SIGNUP-007",
+    "test_name": "Invalid Signup - Empty Password",
+    "status": "Passed",
+    "actual_result": "Signup failed - check page for errors",
+    "response_time": 9.759735584259033,
+    "timestamp": "2026-04-09T22:30:36.654734",
+    "error_message": ""
+  },
+  {
+    "test_id": "SIGNUP-008",
+    "test_name": "Invalid Signup - Invalid Phone Format",
+    "status": "Passed",
+    "actual_result": "Signup failed - check page for errors",
+    "response_time": 9.767064809799194,
+    "timestamp": "2026-04-09T22:30:48.430281",
+    "error_message": ""
+  },
+  {
+    "test_id": "SIGNUP-009",
+    "test_name": "Edge Case - Email with Spaces",
+    "status": "Failed",
+    "actual_result": "Signup failed - check page for errors",
+    "response_time": 9.79214859008789,
+    "timestamp": "2026-04-09T22:31:00.213886",
+    "error_message": ""
+  },
+  {
+    "test_id": "LOGIN-001",
+    "test_name": "Valid Login - Newly Created Account",
+    "status": "Failed",
+    "actual_result": "Login failed - invalid credentials",
+    "response_time": 11.271614074707031,
+    "timestamp": "2026-04-09T22:31:19.874254",
+    "error_message": ""
+  },
+  {
+    "test_id": "LOGIN-002",
+    "test_name": "Valid Login - Existing Account",
+    "status": "Failed",
+    "actual_result": "Login failed - invalid credentials",
+    "response_time": 11.032743453979492,
+    "timestamp": "2026-04-09T22:31:33.160330",
+    "error_message": ""
+  },
+  {
+    "test_id": "LOGIN-003",
+    "test_name": "Invalid Login - Wrong Password",
+    "status": "Passed",
+    "actual_result": "Login failed - invalid credentials",
+    "response_time": 9.730779647827148,
+    "timestamp": "2026-04-09T22:31:46.207565",
+    "error_message": ""
+  },
+  {
+    "test_id": "LOGIN-004",
+    "test_name": "Invalid Login - Non-existent Email",
+    "status": "Passed",
+    "actual_result": "Login failed - invalid credentials",
+    "response_time": 9.4917631149292,
+    "timestamp": "2026-04-09T22:31:57.953303",
+    "error_message": ""
+  },
+  {
+    "test_id": "LOGIN-005",
+    "test_name": "Invalid Login - Empty Fields",
+    "status": "Failed",
+    "actual_result": "Login failed - invalid credentials",
+    "response_time": 9.544655799865723,
+    "timestamp": "2026-04-09T22:32:09.461176",
+    "error_message": ""
+  },
+  {
+    "test_id": "LOGIN-006",
+    "test_name": "Invalid Login - Empty Password",
+    "status": "Failed",
+    "actual_result": "Login failed - invalid credentials",
+    "response_time": 9.653691530227661,
+    "timestamp": "2026-04-09T22:32:21.026179",
+    "error_message": ""
+  },
+  {
+    "test_id": "SEC-001",
+    "test_name": "SQL Injection Test 1",
+    "status": "Failed",
+    "actual_result": "Login failed - invalid credentials",
+    "response_time": 9.580461740493774,
+    "timestamp": "2026-04-09T22:32:32.699224",
+    "error_message": ""
+  },
+  {
+    "test_id": "SEC-002",
+    "test_name": "SQL Injection Test 2",
+    "status": "Failed",
+    "actual_result": "Login failed - invalid credentials",
+    "response_time": 9.676388263702393,
+    "timestamp": "2026-04-09T22:32:44.294413",
+    "error_message": ""
+  },
+  {
+    "test_id": "SEC-003",
+    "test_name": "SQL Injection Test 3",
+    "status": "Failed",
+    "actual_result": "Login failed - invalid credentials",
+    "response_time": 9.645383358001709,
+    "timestamp": "2026-04-09T22:32:55.986294",
+    "error_message": ""
+  },
+  {
+    "test_id": "SEC-101",
+    "test_name": "XSS Test 1",
+    "status": "Failed",
+    "actual_result": "Login failed - invalid credentials",
+    "response_time": 9.568752765655518,
+    "timestamp": "2026-04-09T22:33:07.651589",
+    "error_message": ""
+  },
+  {
+    "test_id": "SEC-102",
+    "test_name": "XSS Test 2",
+    "status": "Failed",
+    "actual_result": "Login failed - invalid credentials",
+    "response_time": 9.582056999206543,
+    "timestamp": "2026-04-09T22:33:19.238625",
+    "error_message": ""
+  },
+  {
+    "test_id": "SEC-103",
+    "test_name": "XSS Test 3",
+    "status": "Failed",
+    "actual_result": "Login failed - invalid credentials",
+    "response_time": 9.581516981124878,
+    "timestamp": "2026-04-09T22:33:30.837003",
+    "error_message": ""
+  },
+  {
+    "test_id": "RESET-001",
+    "test_name": "Valid Reset Password - Existing Email",
+    "status": "Passed",
+    "actual_result": "Reset password email sent",
+    "response_time": 11.393708944320679,
+    "timestamp": "2026-04-09T22:33:50.178939",
+    "error_message": ""
+  },
+  {
+    "test_id": "RESET-002",
+    "test_name": "Invalid Reset Password - Non-existent Email",
+    "status": "Failed",
+    "actual_result": "Reset password email sent",
+    "response_time": 9.35010814666748,
+    "timestamp": "2026-04-09T22:34:03.589287",
+    "error_message": ""
+  },
+  {
+    "test_id": "RESET-003",
+    "test_name": "Invalid Reset Password - Invalid Email",
+    "status": "Failed",
+    "actual_result": "Reset password email sent",
+    "response_time": 9.38073468208313,
+    "timestamp": "2026-04-09T22:34:14.955868",
+    "error_message": ""
+  },
+  {
+    "test_id": "RESET-004",
+    "test_name": "Invalid Reset Password - Empty Email",
+    "status": "Failed",
+    "actual_result": "Reset password email sent",
+    "response_time": 9.283058404922485,
+    "timestamp": "2026-04-09T22:34:26.358198",
+    "error_message": ""
+  },
+  {
+    "test_id": "SEC-001",
+    "test_name": "SQL Injection Test 1",
+    "status": "Failed",
+    "actual_result": "Login failed - invalid credentials",
+    "response_time": 11.372039794921875,
+    "timestamp": "2026-04-09T22:34:45.410556",
+    "error_message": ""
+  },
+  {
+    "test_id": "SEC-002",
+    "test_name": "SQL Injection Test 2",
+    "status": "Failed",
+    "actual_result": "Login failed - invalid credentials",
+    "response_time": 9.919405937194824,
+    "timestamp": "2026-04-09T22:34:58.804351",
+    "error_message": ""
+  },
+  {
+    "test_id": "SEC-003",
+    "test_name": "SQL Injection Test 3",
+    "status": "Failed",
+    "actual_result": "Login failed - invalid credentials",
+    "response_time": 9.688240051269531,
+    "timestamp": "2026-04-09T22:35:10.740997",
+    "error_message": ""
+  },
+  {
+    "test_id": "SEC-101",
+    "test_name": "XSS Test 1",
+    "status": "Failed",
+    "actual_result": "Login failed - invalid credentials",
+    "response_time": 9.620660066604614,
+    "timestamp": "2026-04-09T22:35:22.449105",
+    "error_message": ""
+  },
+  {
+    "test_id": "SEC-102",
+    "test_name": "XSS Test 2",
+    "status": "Failed",
+    "actual_result": "Login failed - invalid credentials",
+    "response_time": 9.62510061264038,
+    "timestamp": "2026-04-09T22:35:34.087178",
+    "error_message": ""
+  },
+  {
+    "test_id": "SEC-103",
+    "test_name": "XSS Test 3",
+    "status": "Failed",
+    "actual_result": "Login failed - invalid credentials",
+    "response_time": 9.572131156921387,
+    "timestamp": "2026-04-09T22:35:45.730048",
+    "error_message": ""
+  }
+]
